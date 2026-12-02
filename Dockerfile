@@ -4,4 +4,4 @@ WORKDIR /app
 
 COPY helloworld.py .
 
-CMD ["python", "helloworld.py"]
+CMD ["python", "hello.py"]
